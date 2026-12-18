@@ -1,559 +1,307 @@
-# 🚀 Single-Stage Model Rocket Design and Flight Simulation using OpenRocket
+<p align="center">
+  <img src="assets/readme/banner.png" alt="Model rocket design and flight simulation banner" width="100%">
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/Aerospace-Engineering-blue" alt="Aerospace">
+  <img src="https://img.shields.io/badge/OpenRocket-Simulation-orange" alt="OpenRocket">
+  <img src="https://img.shields.io/badge/Rocketry-Flight%20Analysis-red" alt="Rocketry">
+  <img src="https://img.shields.io/badge/Java-17%2B-007396?logo=openjdk&logoColor=white" alt="Java 17+">
+  <img src="https://img.shields.io/badge/Project-Completed-success" alt="Completed">
+</p>
 
-![Aerospace](https://img.shields.io/badge/Aerospace-Engineering-blue)
-![Simulation](https://img.shields.io/badge/OpenRocket-Simulation-orange)
-![Rocketry](https://img.shields.io/badge/Rocketry-Flight%20Analysis-red)
-![Status](https://img.shields.io/badge/Project-Completed-success)
-![Research](https://img.shields.io/badge/Domain-Aerospace-green)
-
-### 📡 Design • Simulation • Stability Analysis • Performance Evaluation
-
-### A Comprehensive Aerospace Engineering Project Focused on Model Rocket Design and Flight Simulation
-
-</div>
+<h3 align="center">🚀 A single-stage model rocket designed, simulated and optimised in OpenRocket – reaching 1587 m and Mach ~1.7 with stable flight and safe recovery.</h3>
 
 ---
 
-# 📖 Overview
+## 📌 Table of contents
 
-Rocket design requires a careful balance between aerodynamics, stability, propulsion, and recovery mechanisms. Even small design modifications can significantly impact flight performance, altitude, velocity, and mission success.
-
-This project presents the complete design and simulation of a **single-stage model rocket** using **OpenRocket**, a professional open-source rocket simulation platform widely used for educational and aerospace research purposes.
-
-The study investigates how different motor configurations influence:
-
-* 🚀 Maximum Altitude (Apogee)
-* ⚡ Velocity Profiles
-* 📈 Acceleration Characteristics
-* 🛰️ Flight Stability
-* 🪂 Recovery System Performance
-* ⏱️ Flight Duration
-
-Multiple simulation scenarios were performed to evaluate rocket behavior under varying propulsion systems and to determine the most effective configuration for achieving high-altitude, stable flight.
-
----
-
-# 🎯 Project Objectives
-
-The primary objectives of this project were:
-
-### 🚀 Rocket Design
-
-* Design a stable single-stage model rocket.
-* Develop an aerodynamically efficient airframe.
-* Optimize geometry for altitude performance.
-
-### 📊 Performance Analysis
-
-* Evaluate flight characteristics using simulation.
-* Measure altitude, velocity, and acceleration.
-* Compare performance across motor configurations.
-
-### 🛰️ Stability Assessment
-
-* Analyze Center of Gravity (CG).
-* Analyze Center of Pressure (CP).
-* Validate aerodynamic stability throughout flight.
-
-### 🪂 Recovery Validation
-
-* Assess parachute deployment conditions.
-* Evaluate landing velocity.
-* Ensure safe recovery performance.
-
-### 🎓 Educational Objectives
-
-* Gain hands-on aerospace design experience.
-* Apply engineering design principles.
-* Develop simulation and analytical skills.
+- [🏆 Highlights](#-highlights)
+- [📖 Overview](#-overview)
+- [🎯 Objectives](#-objectives)
+- [🏗️ Rocket configuration](#️-rocket-configuration)
+- [🛰️ Stability analysis](#️-stability-analysis)
+- [🔄 Design & simulation workflow](#-design--simulation-workflow)
+- [🔥 Motor configuration analysis](#-motor-configuration-analysis)
+- [📊 Flight simulation results](#-flight-simulation-results)
+- [🪂 Recovery system](#-recovery-system)
+- [⚙️ Getting started](#️-getting-started)
+- [🎓 Skills demonstrated](#-skills-demonstrated)
+- [🔮 Future enhancements](#-future-enhancements)
+- [👩‍💻 Author](#-author)
 
 ---
 
-# ✨ Key Features
+## 🏆 Highlights
 
-## 🚀 Rocket Design
-
-* Single-stage configuration
-* Aerodynamic airframe
-* Three-fin stabilization system
-* Recovery system integration
-
-## 📈 Flight Simulation
-
-* OpenRocket-based simulations
-* Multi-motor testing
-* Flight trajectory prediction
-* Performance comparison
-
-## 🛰️ Stability Analysis
-
-* CG and CP evaluation
-* Stability margin verification
-* Flight path validation
-
-## 📊 Performance Metrics
-
-* Apogee estimation
-* Velocity analysis
-* Acceleration analysis
-* Flight duration analysis
-
-## 🪂 Recovery Analysis
-
-* Deployment timing evaluation
-* Descent rate analysis
-* Landing safety assessment
+| | | |
+|:---:|:---:|:---:|
+| 🏔️ **1,587 m**<br><sub>peak apogee</sub> | ⚡ **598 m/s**<br><sub>peak velocity · Mach ~1.7</sub> | 📈 **592 m/s²**<br><sub>peak acceleration</sub> |
+| 🔥 **3 motors**<br><sub>H128W-6 · H170-10A · J350W-14A</sub> | 🛰️ **100% stable**<br><sub>positive margin in every run</sub> | 🪂 **100% recovered**<br><sub>successful deployment in every run</sub> |
 
 ---
 
-# 🛠️ Software and Technologies
+## 📖 Overview
 
-| Tool                       | Purpose                      |
-| -------------------------- | ---------------------------- |
-| OpenRocket                 | Rocket design and simulation |
-| Aerodynamic Principles     | Flight behavior analysis     |
-| Engineering Design Methods | Structural configuration     |
-| Simulation Modeling        | Performance evaluation       |
+Rocket design is a balance of aerodynamics, stability, propulsion and recovery – small changes can transform altitude, speed and mission success.
 
----
+This project delivers the complete design and simulation of a **single-stage model rocket** in **OpenRocket**, the open-source rocket simulator used across education and aerospace research. Multiple simulation scenarios compare three motor configurations to find the best set-up for **high-altitude, stable flight**, measuring:
 
-# ⚙️ Installation and Setup
-
-## Prerequisites
-
-Before running the project, ensure the following software is installed:
-
-### Required Software
-
-* Java 17 or Higher
-* OpenRocket
+| 🚀 Apogee | ⚡ Velocity | 📈 Acceleration | 🛰️ Stability | 🪂 Recovery | ⏱️ Flight time |
+|:---:|:---:|:---:|:---:|:---:|:---:|
 
 ---
 
-## Download OpenRocket
+## 🎯 Objectives
 
-Official Website:
-
-🔗 https://openrocket.info/
+| Area | Goals |
+|---|---|
+| 🚀 **Rocket design** | Stable single-stage design · aerodynamically efficient airframe · geometry optimised for altitude |
+| 📊 **Performance** | Simulate altitude, velocity and acceleration · compare motor configurations |
+| 🛰️ **Stability** | Locate CG and CP · verify the stability margin throughout flight |
+| 🪂 **Recovery** | Validate parachute deployment · check landing velocity · ensure safe recovery |
+| 🎓 **Learning** | Hands-on aerospace design, simulation and analysis |
 
 ---
 
-## Running the Simulation
+## 🏗️ Rocket configuration
 
-### Step 1
+<p align="center">
+  <img src="assets/readme/rocket_anatomy.png" alt="Labelled schematic of the rocket showing nose cone, recovery bay, CG, CP, motor mount and fins" width="95%">
+</p>
 
-Install OpenRocket on your system.
+```mermaid
+flowchart LR
+    R(("🚀 Rocket"))
+    R --> N["🔺 Ogive nose cone<br/>low drag · smooth airflow"]
+    R --> B["🧱 Body tube<br/>lightweight structural core"]
+    R --> F["🛩️ 3-fin system<br/>directional stability"]
+    R --> M["🔥 Motor mount<br/>fits all 3 test motors"]
+    R --> C["🪂 Recovery system<br/>parachute · shock cord · bay"]
 
-### Step 2
-
-Open the provided `.ork` rocket design file.
-
-### Step 3
-
-Navigate to:
-
-```text
-Flight Simulations
+    style R fill:#e63946,stroke:#7a1c24,color:#fff
+    style N fill:#eef6ff,stroke:#257de0
+    style B fill:#eef6ff,stroke:#257de0
+    style F fill:#eef6ff,stroke:#257de0
+    style M fill:#fff4ec,stroke:#f47230
+    style C fill:#ecfbf5,stroke:#00b894
 ```
 
-### Step 4
-
-Select the desired motor configuration.
-
-### Step 5
-
-Run the simulation.
-
-### Step 6
-
-Analyze:
-
-* Flight trajectory
-* Stability characteristics
-* Velocity curves
-* Acceleration profiles
-* Recovery performance
+| Subsystem | Design | Purpose |
+|---|---|---|
+| 🔺 Nose cone | Ogive profile | Reduces drag, improves airflow, raises altitude |
+| 🧱 Body tube | Lightweight airframe | Houses recovery system, internals and motor |
+| 🛩️ Fins | Three-fin stabilisation | Keeps the rocket on course and prevents tumbling |
+| 🔥 Motor mount | Multi-motor fit | Accepts every motor tested |
+| 🪂 Recovery | Parachute + shock cord + recovery bay | Safe, reusable recovery |
 
 ---
 
-# 🚀 Rocket Configuration
+## 🛰️ Stability analysis
 
-The rocket consists of several key subsystems designed to maximize flight efficiency and stability.
+A rocket is stable when its **Centre of Gravity (CG)** sits ahead of its **Centre of Pressure (CP)** – aerodynamic forces then turn the nose back into the airflow.
 
----
+```mermaid
+flowchart LR
+    CG["⚖️ Centre of Gravity<br/>balance point"] -->|"must sit ahead of"| CP["🌬️ Centre of Pressure<br/>where aerodynamic forces act"]
+    CP --> S["✅ Positive stability margin"]
+    S --> R1["🎯 Stable flight path"]
+    S --> R2["〰️ Reduced oscillation"]
+    S --> R3["🚀 Safe launch"]
+```
 
-## 🔺 Nose Cone
-
-### Type
-
-Ogive Nose Cone
-
-### Purpose
-
-* Reduce aerodynamic drag
-* Improve airflow characteristics
-* Increase altitude capability
+**Result across every simulation:** ✅ positive stability margin · ✅ stable flight path · ✅ reduced oscillation · ✅ safe launch characteristics
 
 ---
 
-## 🧱 Body Tube
+## 🔄 Design & simulation workflow
 
-### Function
+```mermaid
+flowchart TB
+    A["📐 Design airframe<br/>nose · body · fins"] --> B["⚖️ Check CG / CP<br/>stability margin"]
+    B -->|"margin too low"| A
+    B -->|"stable ✅"| C["🔥 Select motor<br/>H128W · H170 · J350W"]
+    C --> D["▶️ Run OpenRocket<br/>flight simulation"]
+    D --> E["📊 Analyse<br/>apogee · velocity · acceleration"]
+    E --> F["🪂 Validate recovery<br/>deployment · descent · landing"]
+    F --> G{"Best<br/>configuration?"}
+    G -->|"compare next motor"| C
+    G -->|"yes"| H["🏆 J350W-14A<br/>1587 m apogee"]
 
-The body tube serves as the primary structural component and houses:
+    classDef design fill:#eef6ff,stroke:#257de0,color:#191919
+    classDef sim fill:#fff4ec,stroke:#f47230,color:#191919
+    classDef win fill:#ecfbf5,stroke:#00b894,color:#191919
+    class A,B design
+    class C,D,E,F,G sim
+    class H win
+```
 
-* Recovery system
-* Internal components
-* Motor assembly
+### 🛫 Flight profile
 
-### Design Considerations
-
-* Lightweight structure
-* Aerodynamic efficiency
-* Structural integrity
-
----
-
-## 🛩️ Fin System
-
-### Configuration
-
-Three-Fin Stabilization Design
-
-### Purpose
-
-* Maintain directional stability
-* Prevent tumbling
-* Improve flight control
-
----
-
-## 🔥 Motor Mount
-
-Designed to accommodate multiple motor configurations used during testing.
-
----
-
-## 🪂 Recovery System
-
-### Components
-
-* Parachute
-* Shock Cord
-* Recovery Bay
-
-### Objective
-
-Ensure safe and reusable rocket recovery.
-
----
-
-# 🛰️ Stability Analysis
-
-Rocket stability is one of the most critical aspects of aerospace vehicle design.
-
-The simulation evaluated:
-
-### Center of Gravity (CG)
-
-Represents the balance point of the rocket.
-
-### Center of Pressure (CP)
-
-Represents the location where aerodynamic forces act.
-
----
-
-## Stability Requirement
-
-For stable flight:
-
-```text
-Center of Gravity (CG)
-        ↓
-Must remain ahead of
-        ↓
-Center of Pressure (CP)
+```mermaid
+flowchart LR
+    L["🔥 Launch<br/>rail departure"] --> BO["⚡ Motor burnout<br/>peak velocity"]
+    BO --> CO["🌌 Coast<br/>climb on momentum"]
+    CO --> AP["🏔️ Apogee<br/>up to 1587 m"]
+    AP --> DP["🪂 Ejection<br/>parachute deploys"]
+    DP --> DE["⬇️ Controlled descent"]
+    DE --> LD["✅ Safe landing<br/>reusable"]
 ```
 
 ---
 
-## Results
+## 🔥 Motor configuration analysis
 
-The rocket maintained:
+Three motors were simulated, from a moderate H-class to a high-impulse J-class.
 
-✅ Positive Stability Margin
+<table>
+<tr>
+<td width="33%" valign="top">
 
-✅ Stable Flight Path
+### 🟢 H128W-6
+| Metric | Value |
+|---|---|
+| 🏔️ Apogee | 733–761 m |
+| ⚡ Max velocity | 256 m/s |
+| 📈 Max accel. | 326–328 m/s² |
+| ⏱️ Flight time | 134–140 s |
 
-✅ Reduced Oscillation
+✨ Smooth, stable ascent – ideal for educational launches.
 
-✅ Safe Launch Characteristics
+</td>
+<td width="33%" valign="top">
 
----
+### 🟡 H170-10A
+| Metric | Value |
+|---|---|
+| 🏔️ Apogee | 1011 m |
+| ⚡ Max velocity | 282 m/s |
+| 📈 Max accel. | 424 m/s² |
+| ⏱️ Flight time | 142 s |
 
-# 🔥 Motor Configuration Analysis
+✨ Higher thrust and better ascent efficiency – passes the 1 km mark.
 
-Three different motor configurations were evaluated.
+</td>
+<td width="33%" valign="top">
 
----
+### 🔴 J350W-14A 🏆
+| Metric | Value |
+|---|---|
+| 🏔️ Apogee | 1523–1587 m |
+| ⚡ Max velocity | 592–598 m/s |
+| 📈 Max accel. | 364–592 m/s² |
+| ⏱️ Flight time | 113–185 s |
 
-## H128W-6 Motor
+✨ Highest altitude and supersonic speed – best overall performance.
 
-| Parameter            | Value        |
-| -------------------- | ------------ |
-| Apogee               | 733–761 m    |
-| Maximum Velocity     | 256 m/s      |
-| Maximum Acceleration | 326–328 m/s² |
-| Flight Time          | 134–140 s    |
-
-### Performance Summary
-
-* Moderate altitude capability
-* Stable ascent profile
-* Suitable for educational launches
-
----
-
-## H170-10A Motor
-
-| Parameter            | Value    |
-| -------------------- | -------- |
-| Apogee               | 1011 m   |
-| Maximum Velocity     | 282 m/s  |
-| Maximum Acceleration | 424 m/s² |
-| Flight Time          | 142 s    |
-
-### Performance Summary
-
-* Improved altitude performance
-* Higher thrust output
-* Better ascent efficiency
+</td>
+</tr>
+</table>
 
 ---
 
-## J350W-14A Motor
+## 📊 Flight simulation results
 
-| Parameter            | Value        |
-| -------------------- | ------------ |
-| Apogee               | 1523–1587 m  |
-| Maximum Velocity     | 592–598 m/s  |
-| Maximum Acceleration | 364–592 m/s² |
-| Flight Time          | 113–185 s    |
+<p align="center">
+  <img src="assets/readme/motor_comparison.png" alt="Bar charts comparing apogee, velocity, acceleration and flight time across the three motors" width="100%">
+</p>
 
-### Performance Summary
+| Parameter | H128W-6 | H170-10A | J350W-14A 🏆 |
+|---|:---:|:---:|:---:|
+| 🏔️ Apogee | 761 m | 1011 m | **1587 m** |
+| ⚡ Max velocity | 256 m/s | 282 m/s | **598 m/s** |
+| 📈 Max acceleration | 328 m/s² | 424 m/s² | **592 m/s²** |
+| ⏱️ Flight time | 140 s | 142 s | **185 s** |
 
-* Highest altitude achieved
-* Near-supersonic performance
-* Maximum overall efficiency
+<sub>Best simulated run per motor.</sub>
 
----
+| | Result | Why it matters |
+|:---:|---|---|
+| 🏔️ | **1,587 m apogee** with J350W-14A | Higher thrust gives greater vertical acceleration and lower gravity losses |
+| ⚡ | **598 m/s ≈ Mach 1.7** | Supersonic flight while staying aerodynamically stable |
+| 📈 | **592 m/s² peak acceleration** | Fast rail departure and a strong climb |
+| ⏱️ | **185 s** longest flight | Combines high apogee with a controlled parachute descent |
 
-# 📊 Flight Simulation Results
+### 🎯 Major findings
 
-The simulation generated detailed flight performance metrics.
-
----
-
-## 🚀 Maximum Altitude
-
-### Best Result
-
-**1587 meters**
-
-Achieved using:
-
-```text
-J350W-14A Motor
-```
-
-### Significance
-
-Higher thrust produced greater vertical acceleration and reduced gravity losses, resulting in significantly increased altitude.
+- ✅ Higher motor thrust **significantly increases altitude** – apogee doubles from H128W-6 to J350W-14A.
+- ✅ **Stability was maintained** across every simulation.
+- ✅ **Recovery performance was reliable** in every run.
+- ✅ **J350W-14A** delivered the best overall performance.
+- ✅ The design reached **supersonic speed** while staying stable.
+- ✅ OpenRocket **validated the design before any physical build**, saving time and cost.
 
 ---
 
-## ⚡ Maximum Velocity
+## 🪂 Recovery system
 
-### Peak Velocity
+| Check | Result |
+|---|---|
+| 🪂 Parachute deployment | ✅ Successful in every run |
+| ⬇️ Descent profile | ✅ Stable |
+| 🛬 Landing | ✅ Controlled, within safe operating limits |
 
-**598 m/s**
-
-### Approximate Mach Number
-
-**Mach 1.76**
-
-### Significance
-
-The rocket approached near-supersonic flight conditions while maintaining aerodynamic stability.
+**Benefits:** 🛡️ minimal structural damage · ♻️ reusable airframe · 👷 safer recovery operations
 
 ---
 
-## 📈 Maximum Acceleration
+## ⚙️ Getting started
 
-### Peak Acceleration
+**🧰 Prerequisites**
 
-**592 m/s²**
+| Software | Version |
+|---|---|
+| ☕ Java | 17 or higher |
+| 🚀 OpenRocket | Latest – [openrocket.info](https://openrocket.info/) |
 
-### Impact
+**▶️ Run the simulation**
 
-* Rapid launch rail departure
-* Improved altitude performance
-* Increased structural loading
-
----
-
-## ⏱️ Flight Duration
-
-Flight duration varied depending on:
-
-* Motor impulse
-* Altitude achieved
-* Recovery descent time
-
-Maximum observed duration:
-
-**185 seconds**
+1. 📥 Install Java 17+ and OpenRocket.
+2. 📂 Open the provided `.ork` rocket design file.
+3. 🧭 Go to the **Flight simulations** tab.
+4. 🔥 Pick a motor configuration (H128W-6, H170-10A or J350W-14A).
+5. ▶️ Run the simulation.
+6. 📊 Explore the trajectory, stability, velocity, acceleration and recovery plots.
 
 ---
 
-# 🪂 Recovery System Analysis
+## 🎓 Skills demonstrated
 
-The recovery system was evaluated to ensure safe descent and landing.
-
----
-
-## Deployment Performance
-
-Simulation results indicate:
-
-✅ Successful parachute deployment
-
-✅ Stable descent profile
-
-✅ Controlled landing behavior
+| | |
+|---|---|
+| 🛩️ Aerospace engineering concepts | 🛰️ Rocket stability analysis |
+| 💻 Flight simulation techniques | 🌬️ Aerodynamic design principles |
+| 🔥 Propulsion system evaluation | ⚙️ Engineering optimisation methods |
 
 ---
 
-## Landing Safety
+## 🔮 Future enhancements
 
-Landing velocities remained within acceptable operational limits.
-
-Benefits include:
-
-* Reduced structural damage
-* Improved reusability
-* Safer recovery operations
-
----
-
-# 📈 Comparative Performance Summary
-
-| Parameter    | H128W-6  | H170-10A | J350W-14A |
-| ------------ | -------- | -------- | --------- |
-| Apogee       | 761 m    | 1011 m   | 1587 m    |
-| Velocity     | 256 m/s  | 282 m/s  | 598 m/s   |
-| Acceleration | 328 m/s² | 424 m/s² | 592 m/s²  |
-| Flight Time  | 140 s    | 142 s    | 185 s     |
+| | Area | Next steps |
+|:---:|---|---|
+| 🚀 | **Advanced designs** | Multi-stage rockets · payload integration · modular architecture |
+| 🌬️ | **Aerodynamics** | CFD validation · drag reduction · fin geometry optimisation |
+| 🪂 | **Recovery** | Dual-deployment parachutes · autonomous recovery |
+| 📡 | **Electronics** | Flight computer · altimeter · GPS tracking · live telemetry |
+| 🧪 | **Experimental validation** | Build a physical prototype · flight test · compare real data with simulation |
 
 ---
 
-# 🎯 Major Findings
+## 👩‍💻 Author
 
-### ✅ Higher motor thrust significantly increases altitude.
-
-### ✅ Stability was maintained across all simulations.
-
-### ✅ Recovery performance remained reliable.
-
-### ✅ J350W-14A provided the best overall performance.
-
-### ✅ The rocket achieved near-supersonic flight speeds.
-
-### ✅ OpenRocket effectively validated design performance before physical construction.
+**Annie Darling Kanmani A**
+🎓 Department of Artificial Intelligence and Data Science
+🏛️ SRM Madurai College for Engineering and Technology
 
 ---
 
-# 🎓 Learning Outcomes
+## 📜 License
 
-This project provided practical exposure to:
-
-* Aerospace Engineering Concepts
-* Rocket Stability Analysis
-* Flight Simulation Techniques
-* Aerodynamic Design Principles
-* Propulsion System Evaluation
-* Engineering Optimization Methods
+Intended for 🎓 academic research, 📚 educational purposes, 🛩️ aerospace learning and ⚙️ engineering demonstrations.
 
 ---
 
-# 🔮 Future Enhancements
-
-Several opportunities exist for future development.
-
-## Advanced Rocket Designs
-
-* Multi-stage rockets
-* Payload integration
-* Modular architecture
-
-## Aerodynamic Improvements
-
-* CFD validation
-* Drag reduction optimization
-* Fin geometry enhancement
-
-## Recovery Systems
-
-* Dual deployment parachutes
-* Autonomous recovery mechanisms
-
-## Electronics Integration
-
-* Flight computers
-* Altimeters
-* GPS tracking systems
-* Telemetry systems
-
-## Experimental Validation
-
-* Physical prototype construction
-* Flight testing
-* Data comparison with simulation results
-
----
-
-# 👩‍💻 Author
-
-## Annie Darling Kanmani A
-
-**Department of Artificial Intelligence and Data Science**
-
-SRM Madurai College for Engineering and Technology
-
----
-
-# 📜 License
-
-This project is intended for:
-
-* Academic Research
-* Educational Purposes
-* Aerospace Learning
-* Engineering Demonstrations
-
----
-
-# 🌟 Conclusion
-
-This project successfully demonstrates the design, simulation, and evaluation of a high-performance single-stage model rocket using OpenRocket. Through comprehensive stability analysis, propulsion testing, and recovery system validation, the study highlights the effectiveness of simulation-driven aerospace engineering.
-
-The results confirm that careful aerodynamic design, proper motor selection, and rigorous simulation analysis can significantly improve flight performance while ensuring stability and recovery safety.
-
-<div align="center">
-
-### 🚀 Design → 🛰️ Simulate → 📊 Analyze → 🌍 Innovate
-
-</div>
+<p align="center">
+  <b>🚀 Design → 🛰️ Simulate → 📊 Analyse → 🌍 Innovate</b><br><br>
+  ⭐ If you enjoyed this project, consider giving it a star!
+</p>
